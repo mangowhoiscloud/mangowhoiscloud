@@ -28,7 +28,7 @@
 
 | 소속 | 역할 |
 | --- | --- |
-| **@LILT**<br><sub>2026.10.16 – 현재</sub> | AI Benchmark Engineer · 프리랜스<br><sub>AI 코딩 에이전트가 터미널에서 푸는 평가 과제를 한국어 원어 데이터로 제작</sub> |
+| **@LILT**<br><sub>2026.10.16 – 2026.11.06</sub> | AI Benchmark Engineer · 프리랜스<br><sub>AI 코딩 에이전트가 터미널에서 푸는 평가 과제를 한국어 원어 데이터로 제작</sub> |
 | **@pinxlab**<br><sub>2026.03.16 – 2026.05.26</sub> | AI Research Engineer<br><sub>AI R&D 프리랜스&nbsp;· REODE&nbsp;· Kiki&nbsp;· Cotton</sub> |
 | **@Rakuten Symphony Korea**<br><sub>2024.12.09 – 2025.08.31</sub> | Cloud Engineer (L5)<br><sub>Cloud BU 정규직&nbsp;· C 사용자 인증과 SQLite 자격증명 조회 캐시&nbsp;· MinIO root 초기화 설계·구현&nbsp;· 게이트웨이와 스토리지 서버의 락 경합 조사</sub> |
 
