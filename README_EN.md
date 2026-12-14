@@ -28,7 +28,7 @@ Design maps, experiment records and evaluation data are on each case page.
 
 | Company | Role |
 | --- | --- |
-| **[2ndlife](https://2ndlife.dev)**<br><sub>2026.12.09 – present</sub> | Forward Deployed Engineer (FDE)<br><sub>Engineering Team, full-time&nbsp;· Output quality improvement across generative agent products, shared scaffold and quantitative Eval pipeline&nbsp;· Tiered deterministic check, model judgment and human review workflow with non-blocking report gates&nbsp;· Live-streaming server observability (centralized logging and metrics) and client AX discovery and MVP scoping</sub> |
+| **[2ndlife](https://2ndlife.dev)**<br><sub>2026.12.09 – present</sub> | Forward Deployed Engineer (FDE) · Engineering Team, full-time<br><sub>Build agent quality & Eval: ship shared scaffolds and quantitative evaluation pipelines across generative products<br>Enforce tiered quality gates: separate deterministic checks, model judgment, and human review with non-blocking reports<br>Drive observability & client AX: centralize live-server logging/metrics and scope MVPs from on-site discovery</sub> |
 | **@LILT**<br><sub>2026.10.16 – 2026.11.08</sub> | AI Benchmark Engineer · freelance<br><sub>Build evaluation tasks that AI coding agents solve in a terminal, using native Korean data</sub> |
 | **@pinxlab**<br><sub>2026.03.16 – 2026.05.26</sub> | AI Research Engineer<br><sub>AI R&D freelance&nbsp;· REODE&nbsp;· Kiki&nbsp;· Cotton</sub> |
 | **@Rakuten Symphony Korea**<br><sub>2024.12.09 – 2025.08.31</sub> | Cloud Engineer (L5)<br><sub>Cloud BU, full-time&nbsp;· C authentication with an SQLite credential lookup cache&nbsp;· MinIO root initialization, designed and built in C&nbsp;· lock contention between gateways and storage servers</sub> |
