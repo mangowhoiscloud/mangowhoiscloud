@@ -15,7 +15,7 @@ The profile is an index to [mangowhois.ai](https://mangowhois.ai), the reviewed 
 
 - Work done for a company is written `@company`: REODE, Kiki and Cotton are pinxlab AI R&D work and carry `@pinxlab`. Do not call them “업무 프로젝트”.
 - LILT: the line states the role from the public posting only, as the portfolio does. The benchmark's paper link is not used (client-identifying); never state or imply that the owner wrote that benchmark's tasks. No rate in the README.
-- The 1600 × 480 header in `assets/profile-header.png` pairs the GEODE axolotl with a crystalline aperture inspired by Rikugan. Set the wordmark in Mangowhois Display with a 2 px vermilion shadow and the subtitle in Mangowhois Mono. Check both at the README display width of 800 px.
+- The 1600 × 480 header in `assets/profile-header.png` is rendered in Blender Cycles from the portfolio's v31/v34 design system: a cleaved hexagonal obsidian-plum basalt aperture over a stepped Laplacian lattice field, housing smoked-quartz prisms, dark-titanium vernier rings, and one signal-vermilion verification ring. Set the wordmark in Mangowhois Display with a 2 px vermilion shadow and the subtitle in Mangowhois Mono. Check both at the README display width of 800 px.
 - Dates are numeric, `YYYY.MM.DD`, with an en dash for ranges. Pay and salary are never shown.
 - No disclosure (details) blocks, no arrow chains, no emoji, no em dashes. Tables only where columns are real; secondary facts go in a small caption line.
 - The portfolio's Kiki page links to [github.com/mangowhoiscloud#이력](https://github.com/mangowhoiscloud#이력) as a public career record, so the Korean README keeps the `## 이력` heading and names Kiki under @pinxlab.

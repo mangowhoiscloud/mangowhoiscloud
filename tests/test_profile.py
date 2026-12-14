@@ -102,7 +102,7 @@ class RepositoryTests(unittest.TestCase):
         self.assertIn('forbidden pay or salary', self.errors())
 
     def test_language_destination_drift_fails(self):
-        self.change('https://rooftopsnow.tistory.com', 'https://example.com', 'README_EN.md')
+        self.change('https://www.threads.com/@mangowhois', 'https://example.com', 'README_EN.md')
         self.assertIn('bilingual destination mismatch', self.errors())
 
     def test_localized_case_drift_fails(self):
@@ -110,7 +110,7 @@ class RepositoryTests(unittest.TestCase):
         self.assertIn('bilingual destination mismatch: https://mangowhois.ai/kiki/', self.errors())
 
     def test_insecure_link_fails(self):
-        self.change('https://rooftopsnow.tistory.com', 'http://rooftopsnow.tistory.com')
+        self.change('https://www.threads.com/@mangowhois', 'http://www.threads.com/@mangowhois')
         self.assertIn('unsupported URL scheme', self.errors())
 
     def test_extra_heading_fails(self):
