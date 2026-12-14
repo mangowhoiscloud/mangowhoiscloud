@@ -1,18 +1,18 @@
 <p align="right"><a href="README.md">한국어</a> · <strong>English</strong></p>
 
-<a href="https://mangowhois.ai/en/"><img src="assets/profile-header.png" width="800" alt="mangowhois · AI Agent Engineering · Backend &amp; Infrastructure"></a>
+<a href="https://mangowhois.ai/en/"><img src="assets/profile-header.png" width="800" alt="mangowhois · Forward Deployed Engineer · AI Agent &amp; Eval Systems"></a>
 
 # Jihwan Ryu
 
 I build agents whose decisions and actions can be traced and verified.
 
 <p>
-  <a href="https://mangowhois.ai/en/"><img src="https://img.shields.io/badge/mangowhois.ai-e8542f?style=for-the-badge" alt="mangowhois.ai"></a>
-  <a href="mailto:jihwan.ryu@mangowhois.ai"><img src="https://img.shields.io/badge/Email-181c1a?style=for-the-badge" alt="Email: jihwan.ryu@mangowhois.ai"></a>
-  <a href="https://www.linkedin.com/in/mangowhois/"><img src="https://img.shields.io/badge/LinkedIn-181c1a?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://www.youtube.com/@mango_fr"><img src="https://img.shields.io/badge/YouTube-181c1a?style=for-the-badge" alt="YouTube"></a>
-  <a href="https://www.threads.com/@mangowhois"><img src="https://img.shields.io/badge/Threads-181c1a?style=for-the-badge" alt="Threads"></a>
-  <a href="https://rooftopsnow.tistory.com"><img src="https://img.shields.io/badge/Blog-181c1a?style=for-the-badge" alt="Blog"></a>
+  <a href="https://mangowhois.ai/en/"><img src="https://img.shields.io/badge/mangowhois.ai-E8542F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D" alt="mangowhois.ai"></a>
+  <a href="mailto:jihwan.ryu@mangowhois.ai"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: jihwan.ryu@mangowhois.ai"></a>
+  <a href="https://www.linkedin.com/in/mangowhois/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@mango_fr"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.threads.com/@mangowhois"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"></a>
+  <a href="https://rooftopsnow.tistory.com"><img src="https://img.shields.io/badge/Tistory-EB531F?style=for-the-badge&logo=tistory&logoColor=white" alt="Tistory Blog"></a>
 </p>
 
 ## Work
