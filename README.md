@@ -28,7 +28,7 @@
 
 | 소속 | 역할 |
 | --- | --- |
-| **[2ndlife](https://2ndlife.dev)**<br><sub>2026.12.09 – present</sub> | Forward Deployed Engineer (FDE) · 개발팀 정규직<br><sub>생성형 에이전트 품질·평가 구축: 공통 스캐폴드와 정량 Eval 파이프라인 설계·운영<br>단계별 품질 게이트 적용: 결정론적 검사·모델 판정·사람 검수 분리 및 비차단 리포트 운영<br>운영 관측성·고객사 AX 실행: 라이브 서버 로깅·메트릭 중앙화 및 현장 요구사항 기반 MVP 산정</sub> |
+| **[2ndlife](https://2ndlife.dev)**<br><sub>2026.12.09 – present</sub> | Forward Deployed Engineer · 개발팀 정규직<br><sub>생성형 에이전트 품질·평가 구축: 공통 스캐폴드와 정량 Eval 파이프라인 설계·운영<br>단계별 품질 게이트 적용: 결정론적 검사·모델 판정·사람 검수 분리 및 비차단 리포트 운영<br>운영 관측성·고객사 AX 실행: 라이브 서버 로깅·메트릭 중앙화 및 현장 요구사항 기반 MVP 산정</sub> |
 | **@LILT**<br><sub>2026.10.16 – 2026.11.08</sub> | AI Benchmark Engineer · 프리랜스<br><sub>AI 코딩 에이전트가 터미널에서 푸는 평가 과제를 한국어 원어 데이터로 제작</sub> |
 | **@pinxlab**<br><sub>2026.03.16 – 2026.05.26</sub> | AI Research Engineer<br><sub>AI R&D 프리랜스&nbsp;· REODE&nbsp;· Kiki&nbsp;· Cotton</sub> |
 | **@Rakuten Symphony Korea**<br><sub>2024.12.09 – 2025.08.31</sub> | Cloud Engineer (L5)<br><sub>Cloud BU 정규직&nbsp;· C 사용자 인증과 SQLite 자격증명 조회 캐시&nbsp;· MinIO root 초기화 설계·구현&nbsp;· 게이트웨이와 스토리지 서버의 락 경합 조사</sub> |
