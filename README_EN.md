@@ -6,9 +6,14 @@
 
 I build agents whose decisions and actions can be traced and verified.
 
-### [mangowhois.ai](https://mangowhois.ai/en/)
-
-[jihwan.ryu@mangowhois.ai](mailto:jihwan.ryu@mangowhois.ai)&nbsp;· [LinkedIn](https://www.linkedin.com/in/mangowhois/)&nbsp;· [YouTube](https://www.youtube.com/@mango_fr)&nbsp;· [Threads](https://www.threads.com/@mangowhois)&nbsp;· [Blog](https://rooftopsnow.tistory.com)
+<p>
+  <a href="https://mangowhois.ai/en/"><img src="https://img.shields.io/badge/mangowhois.ai-e8542f?style=for-the-badge" alt="mangowhois.ai"></a>
+  <a href="mailto:jihwan.ryu@mangowhois.ai"><img src="https://img.shields.io/badge/Email-181c1a?style=for-the-badge" alt="Email: jihwan.ryu@mangowhois.ai"></a>
+  <a href="https://www.linkedin.com/in/mangowhois/"><img src="https://img.shields.io/badge/LinkedIn-181c1a?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@mango_fr"><img src="https://img.shields.io/badge/YouTube-181c1a?style=for-the-badge" alt="YouTube"></a>
+  <a href="https://www.threads.com/@mangowhois"><img src="https://img.shields.io/badge/Threads-181c1a?style=for-the-badge" alt="Threads"></a>
+  <a href="https://rooftopsnow.tistory.com"><img src="https://img.shields.io/badge/Blog-181c1a?style=for-the-badge" alt="Blog"></a>
+</p>
 
 ## Work
 

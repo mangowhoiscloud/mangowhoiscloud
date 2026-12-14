@@ -6,9 +6,14 @@
 
 판단에서 실행까지, 추적하고 검증할&nbsp;수&nbsp;있는 에이전트를 만듭니다.
 
-### [mangowhois.ai](https://mangowhois.ai/)
-
-[jihwan.ryu@mangowhois.ai](mailto:jihwan.ryu@mangowhois.ai)&nbsp;· [LinkedIn](https://www.linkedin.com/in/mangowhois/)&nbsp;· [YouTube](https://www.youtube.com/@mango_fr)&nbsp;· [Threads](https://www.threads.com/@mangowhois)&nbsp;· [블로그](https://rooftopsnow.tistory.com)
+<p>
+  <a href="https://mangowhois.ai/"><img src="https://img.shields.io/badge/mangowhois.ai-e8542f?style=for-the-badge" alt="mangowhois.ai"></a>
+  <a href="mailto:jihwan.ryu@mangowhois.ai"><img src="https://img.shields.io/badge/Email-181c1a?style=for-the-badge" alt="Email: jihwan.ryu@mangowhois.ai"></a>
+  <a href="https://www.linkedin.com/in/mangowhois/"><img src="https://img.shields.io/badge/LinkedIn-181c1a?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@mango_fr"><img src="https://img.shields.io/badge/YouTube-181c1a?style=for-the-badge" alt="YouTube"></a>
+  <a href="https://www.threads.com/@mangowhois"><img src="https://img.shields.io/badge/Threads-181c1a?style=for-the-badge" alt="Threads"></a>
+  <a href="https://rooftopsnow.tistory.com"><img src="https://img.shields.io/badge/Blog-181c1a?style=for-the-badge" alt="Blog"></a>
+</p>
 
 ## 작업
 
